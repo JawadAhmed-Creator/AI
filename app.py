@@ -1,2 +1,3 @@
 print("Hello GitHub!")
-print("My first AI project")
+print("Learning Git Branching")
+print("This is development branch")
